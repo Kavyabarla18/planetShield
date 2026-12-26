@@ -1,0 +1,5 @@
+{"name":"planetshield","version":"0.2.0","private":true,
+"scripts":{"dev":"next dev","build":"next build","start":"next start","typecheck":"next typegen && tsc --noEmit"},
+"engines":{"node":">=20.9"},
+"dependencies":{"@clerk/nextjs":"7.15.3","next":"16.5.3","react":"19.3.1","react-dom":"19.3.1"},
+"devDependencies":{"typescript":"5.9.3","@types/node":"^22","@types/react":"^19","@types/react-dom":"^19"}}
