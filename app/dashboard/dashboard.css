@@ -1,0 +1,22 @@
+body:has(.dash) { margin: 0; background: #f4f6f8; color: #1b2733; font-family: "Segoe UI", system-ui, sans-serif; }
+body:has(.dash) header { display: flex; justify-content: space-between; align-items: center; padding: .8rem 1.5rem; background: #0b2e3c; color: #fff; }
+body:has(.dash) main { display: block; padding: 1.5rem 1rem; }
+.dash { max-width: 72rem; margin: auto; }
+.dash h1 { margin: 0; font-size: 1.5rem; } .dash h2 { margin: 0 0 .75rem; font-size: 1rem; }
+.dash .crumb, .dash dt, .dash small, .dash .more { color: #5b6b78; font-size: .85rem; margin: 0; }
+.dash .head, .dash .tools, .dash form { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
+.dash .head { justify-content: space-between; } .dash .tools { margin: 1rem 0; } .dash form { flex: 1; }
+.dash input { flex: 1; min-width: 12rem; } .dash input, .dash button { font: inherit; padding: .55rem .8rem; border: 1px solid #c5d0d8; border-radius: 6px; background: #fff; color: inherit; }
+.dash button { background: #0b6bcb; border-color: #0b6bcb; color: #fff; cursor: pointer; } .dash button:disabled { opacity: .6; }
+.dash .more a { margin-right: .75rem; } .dash a { color: #0b6bcb; }
+.dash .badge, .dash .note { background: #fff1d6; color: #6b3d00; border-radius: 6px; padding: .35rem .75rem; } .dash .badge.ok { background: #def3e3; color: #14622b; }
+.dash .card { background: #fff; border: 1px solid #dde4ea; border-radius: 8px; padding: 1rem; margin: 0 0 1rem; }
+.dash .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 0; }
+.dash dd { margin: .25rem 0 0; font-size: 1.8rem; font-weight: 600; }
+.dash .cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; }
+@media (max-width: 50rem) { .dash .cols { grid-template-columns: minmax(0, 1fr); } }
+.dash .bars { display: flex; align-items: flex-end; gap: .5rem; text-align: center; }
+.dash .bars div { flex: 1; display: flex; flex-direction: column; align-items: center; gap: .25rem; }
+.dash .bars i { width: 60%; min-height: 2px; background: #0b6bcb; border-radius: 3px 3px 0 0; }
+.dash .scroll { overflow-x: auto; } .dash table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+.dash th, .dash td { text-align: left; padding: .5rem; border-bottom: 1px solid #e6ebef; }
